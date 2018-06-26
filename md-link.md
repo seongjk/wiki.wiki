@@ -1,2 +1,2 @@
-[readme](~/wiki/blob/master/README.md)
+[readme](wiki/blob/master/README.md)
 [test](test.md)
