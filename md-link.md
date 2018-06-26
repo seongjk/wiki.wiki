@@ -1,2 +1,2 @@
-[readme](wiki/README.md)
-[test](wiki/test.md)
+[readme](README.md)
+[test](test.md)
